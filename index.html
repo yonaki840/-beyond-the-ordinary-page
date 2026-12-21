@@ -40,9 +40,18 @@ dialog small{text-align:center;padding:6px;color:var(--mute)}
 </style></head><body><main>
 <header><h1>尋常之外</h1><p><time>12.26 – 01.08</time>凱奧藝術 KAI’S Gallery</p></header>
 <div class="stagecol"><div class="view"><canvas id="stage" role="img" aria-label="彈簧摺頁模擬，點擊或左右滑動翻摺"></canvas></div>
-<div class="steps" id="steps"></div></div>
+<div class="steps" id="steps"></div>
+<button type="button" id="zoom" aria-haspopup="dialog" aria-controls="reader">
+  <svg aria-hidden="true" focusable="false" width="20" height="20"
+       viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       stroke-width="1.7" stroke-linecap="round">
+    <circle cx="10.5" cy="10.5" r="6.5"/>
+    <path d="m15.4 15.4 5.1 5.1"/>
+  </svg>
+  放大閱讀
+</button>
+</div>
 <nav class="index" id="index" aria-label="目錄"></nav>
-<button type="button" id="zoom" aria-haspopup="dialog" aria-controls="reader"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.4 15.4 5.1 5.1"/></svg>放大閱讀</button>
 </main>
 <dialog id="reader" aria-label="單欄閱讀"><div class="bar"><div class="tabs" id="tabs"></div><button id="close" aria-label="關閉">×</button></div>
 <div class="scroll" id="scroll"><img id="detail" alt=""></div><small>點圖片放大文字</small></dialog>
